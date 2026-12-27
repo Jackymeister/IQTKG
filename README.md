@@ -1,6 +1,6 @@
 # IQTKG
 
-Official anonymous implementation of **Beyond Historical Connectivity: Iterative Evidence Relay via Quantized Semantics for Temporal Knowledge Graph Extrapolation**.
+Official anonymous implementation of **IQTKG: Iterative Evidence Relay via Quantized Semantics for Temporal Knowledge Graph Extrapolation**.
 
 ## Project Structure
 
