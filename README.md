@@ -2,6 +2,8 @@
 
 Official anonymous implementation of **IQTKG: Iterative Evidence Relay via Quantized Semantics for Temporal Knowledge Graph Extrapolation**.
 
+We provide the official implementation of IQTKG as supplementary software to illustrate the core methodology and its underlying design principles in a controlled experimental setting.
+
 ## Project Structure
 
 ```text
