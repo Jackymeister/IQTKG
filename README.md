@@ -5,18 +5,25 @@ Official anonymous implementation of **IQTKG: Iterative Evidence Relay via Quant
 ## Project Structure
 
 ```text
+Official anonymous implementation of **IQTKG: Iterative Evidence Relay via Quantized Semantics for Temporal Knowledge Graph Extrapolation**.
+
+## Project Structure
+
+```text
 IQTKG/
-├── main.py             # Training and time-aware filtered evaluation entrypoint
+├── main.py             # Training and time-aware filtered evaluation
+├── transfer.py         # Cross-graph transfer evaluation
 ├── requirements.txt    # Python dependencies
-└── iqtkg/
-    ├── __init__.py     # Package exports
-    ├── data.py         # Chronological TKG dataset loader (strict < t splits)
-    ├── history.py      # Strictly causal temporal history and recurrence tracker
-    ├── quantizer.py    # Interaction profiles, lexical transfer, and balanced k-means quantization
-    ├── layers.py       # Temporal encoder layers, ConvTransE decoder, and codebooks
-    ├── model.py        # IQTKG model and iterative evidence relay core
-    ├── metrics.py      # Time-aware filtered ranking metrics (MRR, Hits@1/3/10)
-    └── utils.py        # Deterministic seeding and checkpoint I/O
+├── iqtkg/
+│   ├── __init__.py     # Package initialization
+│   ├── data.py         # Chronological TKG dataset loader
+│   ├── history.py      # Temporal history and recurrence tracking
+│   ├── quantizer.py    # Semantic codebook construction
+│   ├── layers.py       # Temporal encoder and decoder layers
+│   ├── model.py        # IQTKG model
+│   ├── relay.py        # Iterative evidence relay
+│   ├── metrics.py      # Time-aware filtered ranking metrics
+│   └── utils.py        # Random seeding and checkpoint management
 ```
 
 ## Requirements
